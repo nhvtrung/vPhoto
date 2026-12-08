@@ -1,0 +1,9 @@
+# Built programs go to GitHub Releases, not into the repo
+*.exe
+*.zip
+# Settings, logs and caches (paths, computer names, encrypted keys)
+*.ini
+error.log
+*.log
+__pycache__/
+*.pyc
